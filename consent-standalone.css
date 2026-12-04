@@ -1,0 +1,11 @@
+.consent-banner { display:none; position:fixed; inset:auto 16px 16px; z-index:10000; font-family:Arial,sans-serif; }
+.consent-banner.show { display:block; }
+.consent-content { max-width:960px; margin:auto; padding:18px 20px; border:1px solid #d8d8d8; border-radius:10px; background:#fff; color:#222; box-shadow:0 8px 30px #0003; display:flex; gap:24px; align-items:center; justify-content:space-between; }
+.consent-content h3 { margin:0 0 8px; font-size:18px; }
+.consent-content p { margin:0; font-size:14px; line-height:1.5; }
+.consent-content a { color:#5b4726; text-decoration:underline; }
+.consent-actions { display:flex; gap:10px; flex-shrink:0; }
+.consent-btn { border:1px solid #6b552f; border-radius:6px; padding:10px 14px; cursor:pointer; font-weight:600; }
+.consent-btn-accept { background:#6b552f; color:#fff; }
+.consent-btn-reject { background:#fff; color:#302819; }
+@media(max-width:650px) { .consent-content { align-items:stretch; flex-direction:column; gap:14px; } .consent-actions { flex-wrap:wrap; } .consent-btn { flex:1; } }

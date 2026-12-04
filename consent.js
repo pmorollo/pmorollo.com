@@ -24,7 +24,6 @@
 
     function createBanner() {
         if (document.getElementById('consent-banner')) return;
-        const prefix = location.pathname.includes('/artigos/') ? '../' : '';
         const banner = document.createElement('div');
         banner.className = 'consent-banner';
         banner.id = 'consent-banner';
@@ -34,7 +33,7 @@
             <div class="consent-content">
                 <div class="consent-text">
                     <h3>Respeitamos sua privacidade</h3>
-                    <p>Usamos cookies para medir o funcionamento do site e, quando autorizado, exibir anúncios. Consulte a <a href="${prefix}politica-privacidade.html">Política de Privacidade</a>.</p>
+                    <p>Usamos cookies para medir o funcionamento do site e, quando autorizado, exibir anúncios. Consulte a <a href="/politica-privacidade.html">Política de Privacidade</a>.</p>
                 </div>
                 <div class="consent-actions">
                     <button type="button" class="consent-btn consent-btn-reject" id="consent-reject">Recusar opcionais</button>
