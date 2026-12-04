@@ -1,5 +1,23 @@
 const articles = [
     {
+        id: 9,
+        slug: "por-que-acreditamos-em-bentinho",
+        url: "artigos/por-que-acreditamos-em-bentinho.html",
+        shortTitle: "Por que acreditamos em Bentinho?",
+        subtitle: "O narrador de Dom Casmurro e a construção de uma versão",
+        excerpt: "Como memória, ponto de vista e suspeita orientam nossa leitura de Dom Casmurro? Uma análise de como Bento Santiago constrói seu relato.",
+        category: "literatura",
+        categoryName: "Literatura",
+        author: "Pedro Morollo",
+        authorInitial: "P",
+        date: "4 Dez 2026",
+        publishedAt: "2026-12-04",
+        words: 930,
+        readTime: "5 min de leitura",
+        image: "estudar/dom-casmurro/imagens/casarao.webp",
+        thumb: "estudar/dom-casmurro/imagens/casarao.webp"
+    },
+    {
         id: 0,
         slug: "machado-de-assis",
         url: "artigos/machado-de-assis.html",
