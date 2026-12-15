@@ -5,10 +5,10 @@
     <meta name="facebook-domain-verification" content="g3fzd498zarvoh2zyzvmqclvy9lhng" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Página Virada, por Pedro Morollo | Livros, leituras e cinema</title>
-    <meta name="description" content="Um espaço pessoal de Pedro Morollo para indicar boas leituras, conversar sobre livros e cinema e apresentar seus e-books de literatura.">
+    <meta name="description" content="Indicações de bons livros, edições em acesso aberto, notas de leitura e e-books de literatura. Curadoria de Pedro Morollo.">
     <meta name="keywords" content="literatura, leitura, releitura, interpretação, crítica literária, Antonio Candido, Machado de Assis, Clarice Lispector, ensaios">
     <meta property="og:title" content="Página Virada — Livros que mudam o jeito de olhar">
-    <meta property="og:description" content="Indicações de leitura, conversas sobre livros e cinema e e-books literários, por Pedro Morollo.">
+    <meta property="og:description" content="Descubra o que ler: indicações de livros, edições em acesso aberto e e-books literários, por Pedro Morollo.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://pmorollo.com/">
     <meta property="og:image" content="https://pmorollo.com/assets/images/macabea-cidade.webp">
@@ -73,6 +73,15 @@
       .pv-capa__links a:first-child { color: #20372d; background: #f2ce8f; }
       .pv-capa__links a:focus-visible { outline: 2px solid #fff8e7; outline-offset: 3px; }
       .pv-capa__links a:hover { text-decoration: underline; }
+      .pv-curadoria { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1rem; }
+      .pv-curadoria__card { padding: clamp(1rem, 3vw, 1.55rem); border: 1px solid var(--border, #c6c2af); border-radius: .45rem; background: var(--bg-secondary, #f8f1e6); color: var(--text-primary, #24382c); }
+      .pv-curadoria__card h2 { font: 500 clamp(1.55rem, 3vw, 2.25rem)/1.15 Georgia,serif; margin: 0 0 .55rem; color: inherit; }
+      .pv-curadoria__card p { margin: .4rem 0 .75rem; }
+      .pv-curadoria__card a { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: .17em; }
+      .pv-curadoria__meta { font-size: .92rem; }
+      .pv-curadoria__frase { font: italic clamp(1.2rem, 2vw, 1.6rem)/1.35 Georgia,serif; }
+      @media (max-width: 640px) { .pv-curadoria { grid-template-columns: 1fr; } }
+      #leitura-da-vez, #hora-do-cafe { scroll-margin-top: 6rem; }
     </style>
 </head>
 <body>
@@ -126,12 +135,30 @@
                     <div class="pv-capa__interior">
                         <p class="pv-capa__selo">Um espaço pessoal de leitura · Pedro Morollo</p>
                         <h1 id="pv-capa-titulo">Livros que mudam o jeito de olhar.</h1>
-                        <p class="pv-capa__texto">Boas leituras, o que fica depois da última página e os filmes que fazem a gente voltar ao livro.</p>
+                        <p class="pv-capa__texto">Um lugar para descobrir o que ler: bons livros, edições de acesso aberto e ideias que ficam depois da última página.</p>
                         <div class="pv-capa__links">
-                            <a href="/como-a-literatura-funciona/">Meu e-book de literatura</a>
-                            <a href="https://ims.com.br/filme/a-hora-da-estrela/">Livro e cinema: A hora da estrela</a>
+                            <a href="#leitura-da-vez">Ver a leitura da vez</a>
+                            <a href="#hora-do-cafe">Hora do Café</a>
+                            <a href="/como-a-literatura-funciona/">Meus e-books</a>
                         </div>
                     </div>
+                </div>
+            </section>
+            <section class="section" aria-label="Indicações e Hora do Café">
+                <div class="container pv-curadoria">
+                    <article class="pv-curadoria__card" id="leitura-da-vez">
+                        <p class="pv-curadoria__meta"><strong>Leitura da vez</strong></p>
+                        <h2><cite>Dom Casmurro</cite></h2>
+                        <p class="pv-curadoria__meta">Machado de Assis · Romance · 1899</p>
+                        <p>Bentinho conta a própria história. Em vez de procurar uma resposta sobre Capitu, experimente reparar no que ele afirma com certeza e no que realmente testemunhou. Sem spoilers.</p>
+                        <p><a href="https://digital.bbm.usp.br/handle/bbm/4828">Ler grátis na Biblioteca Brasiliana da USP</a></p>
+                    </article>
+                    <aside class="pv-curadoria__card" id="hora-do-cafe" aria-labelledby="pv-cafe-titulo">
+                        <h2 id="pv-cafe-titulo">Hora do Café</h2>
+                        <p class="pv-curadoria__frase">Que livro você gostaria de ler de novo pela primeira vez?</p>
+                        <p class="pv-curadoria__meta"><strong>Do livro à tela</strong></p>
+                        <p><a href="https://ims.com.br/filme/a-hora-da-estrela/">Livro e cinema: A hora da estrela</a> · ficha do filme no Instituto Moreira Salles.</p>
+                    </aside>
                 </div>
             </section>
                         <!-- PILAR ESTUDAR LITERATURA (REBRAND ESTRUTURAL) -->
