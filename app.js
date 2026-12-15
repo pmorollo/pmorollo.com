@@ -14,8 +14,11 @@ const articles = [
         publishedAt: "2026-12-04",
         words: 930,
         readTime: "5 min de leitura",
-        image: "estudar/dom-casmurro/imagens/casarao.webp",
-        thumb: "estudar/dom-casmurro/imagens/casarao.webp"
+        image: "assets/images/capitu-pagina-virada-v2.webp",
+        thumb: "assets/images/capitu-pagina-virada-v2.webp",
+        thumbWidth: 900,
+        thumbHeight: 600,
+        thumbAlt: "Ilustração de Capitu junto à janela"
     },
     {
         id: 0,
@@ -271,7 +274,7 @@ function renderGrid() {
 
         card.innerHTML = `
             <div class="card-image-wrap">
-                <img src="${art.thumb}" alt="${art.shortTitle}" loading="lazy">
+                <img src="${art.thumb}" alt="${art.thumbAlt || art.shortTitle}" loading="lazy"${art.thumbWidth && art.thumbHeight ? ` width="${art.thumbWidth}" height="${art.thumbHeight}" style="display:block;width:100%;height:auto;"` : ""}>
                 <span class="card-badge">${isNewArticle(art) ? 'Novo · ' : ''}${art.categoryName}</span>
             </div>
             <div class="card-content">
