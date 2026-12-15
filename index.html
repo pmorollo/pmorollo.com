@@ -4,17 +4,17 @@
     <meta charset="UTF-8">
     <meta name="facebook-domain-verification" content="g3fzd498zarvoh2zyzvmqclvy9lhng" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página Virada, por Pedro Morollo — Leitura Literária & Percursos de Estudo</title>
-    <meta name="description" content="A literatura como lente para compreender a linguagem, a sociedade e a experiência humana. Ensaios e releituras das grandes obras para leitores atentos e autônomos. Por Pedro Morollo.">
+    <title>Página Virada, por Pedro Morollo | Livros, leituras e cinema</title>
+    <meta name="description" content="Um espaço pessoal de Pedro Morollo para indicar boas leituras, conversar sobre livros e cinema e apresentar seus e-books de literatura.">
     <meta name="keywords" content="literatura, leitura, releitura, interpretação, crítica literária, Antonio Candido, Machado de Assis, Clarice Lispector, ensaios">
-    <meta property="og:title" content="Página Virada — Leitura Literária, Interpretação & Vida Contemporânea">
-    <meta property="og:description" content="Ensaios e releituras que mostram como a literatura produz seus efeitos — da experiência da leitura ao diálogo com o presente.">
+    <meta property="og:title" content="Página Virada — Livros que mudam o jeito de olhar">
+    <meta property="og:description" content="Indicações de leitura, conversas sobre livros e cinema e e-books literários, por Pedro Morollo.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://pmorollo.com/">
     <meta property="og:image" content="https://pmorollo.com/assets/images/macabea-cidade.webp">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Página Virada — Literatura e interpretação">
-    <meta name="twitter:description" content="Ensaios e releituras para compreender como a literatura produz seus efeitos.">
+    <meta name="twitter:title" content="Página Virada — Livros, leituras e cinema">
+    <meta name="twitter:description" content="Boas leituras e o que fica depois da última página.">
     <meta name="twitter:image" content="https://pmorollo.com/assets/images/macabea-cidade.webp">
     <link rel="canonical" href="https://pmorollo.com/">
     <link rel="alternate" type="application/rss+xml" title="Página Virada — RSS" href="https://pmorollo.com/rss.xml">
@@ -43,7 +43,7 @@
       "name": "Página Virada",
       "alternateName": "Página Virada, por Pedro Morollo",
       "url": "https://pmorollo.com/",
-      "description": "Ensaios, crítica literária e percursos de leitura para interpretar as grandes obras e dialogar com o presente.",
+      "description": "Indicações de leitura, conversas sobre literatura e cinema e e-books literários, por Pedro Morollo.",
       "publisher": {
         "@type": "Person",
         "name": "Pedro Morollo",
@@ -62,6 +62,18 @@
       }
     }
     </script>
+    <style>
+      .pv-capa { margin-block: clamp(1.25rem, 4vw, 2.75rem); }
+      .pv-capa__interior { padding: clamp(1.35rem, 5vw, 3.5rem); background: #254537; color: #fff8e7; border-radius: .45rem; }
+      .pv-capa__interior h1 { color: inherit; font: 500 clamp(2.2rem, 5vw, 4rem)/1.08 Georgia, serif; max-width: 19ch; margin: .5rem 0 .85rem; }
+      .pv-capa__selo { color: #ffe0a8; font-size: .85rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+      .pv-capa__texto { max-width: 53ch; font-size: 1.08rem; margin-bottom: 1.15rem; }
+      .pv-capa__links { display: flex; flex-wrap: wrap; gap: .65rem; }
+      .pv-capa__links a { display: inline-block; padding: .55rem .85rem; text-decoration: none; border: 1px solid #f2ce8f; border-radius: .25rem; color: #fff8e7; font-weight: 600; }
+      .pv-capa__links a:first-child { color: #20372d; background: #f2ce8f; }
+      .pv-capa__links a:focus-visible { outline: 2px solid #fff8e7; outline-offset: 3px; }
+      .pv-capa__links a:hover { text-decoration: underline; }
+    </style>
 </head>
 <body>
 
@@ -109,13 +121,26 @@
 
     <main>
         <div id="home-view">
+            <section class="pv-capa" aria-labelledby="pv-capa-titulo">
+                <div class="container">
+                    <div class="pv-capa__interior">
+                        <p class="pv-capa__selo">Um espaço pessoal de leitura · Pedro Morollo</p>
+                        <h1 id="pv-capa-titulo">Livros que mudam o jeito de olhar.</h1>
+                        <p class="pv-capa__texto">Boas leituras, o que fica depois da última página e os filmes que fazem a gente voltar ao livro.</p>
+                        <div class="pv-capa__links">
+                            <a href="/como-a-literatura-funciona/">Meu e-book de literatura</a>
+                            <a href="https://ims.com.br/filme/a-hora-da-estrela/">Livro e cinema: A hora da estrela</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
                         <!-- PILAR ESTUDAR LITERATURA (REBRAND ESTRUTURAL) -->
             <section class="section estudar-home-section" id="estudar-literatura">
                 <div class="container">
                     <div class="estudar-home-header">
                         <div>
                             <span class="card-badge card-badge-estudar" style="margin-bottom:10px;display:inline-block;">Pilar de Formação do Leitor · por Pedro Morollo</span>
-                            <h1 class="estudar-home-title" style="margin-bottom:12px;">Escolha uma obra para estudar</h1>
+                            <h2 class="estudar-home-title" style="margin-bottom:12px;">Escolha uma obra para estudar</h2>
                             <p class="estudar-home-subtitle">Encontre um roteiro de leitura, explicações e exercícios para cada livro.</p>
                         </div>
                         <a href="estudar/index.html" class="estudar-home-link-all">Ver índice completo de obras &rarr;</a>
