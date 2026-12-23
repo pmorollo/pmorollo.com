@@ -270,7 +270,9 @@ function renderGrid() {
     filtered.forEach(art => {
         const card = document.createElement('article');
         card.className = 'article-card';
-        card.onclick = () => window.location.href = art.url;
+        card.addEventListener('click', event => {
+            if (!event.defaultPrevented && !event.target.closest('a')) window.location.href = art.url;
+        });
 
         card.innerHTML = `
             <div class="card-image-wrap">
@@ -278,7 +280,7 @@ function renderGrid() {
                 <span class="card-badge">${isNewArticle(art) ? 'Novo · ' : ''}${art.categoryName}</span>
             </div>
             <div class="card-content">
-                <h3 class="article-card-short-title">${art.shortTitle}</h3>
+                <h3 class="article-card-short-title"><a href="${art.url}" style="color: inherit; text-decoration: none;">${art.shortTitle}</a></h3>
                 <p class="article-card-subtitle">${art.subtitle}</p>
                 <div class="card-meta">
                     <span>${art.date}</span>
@@ -299,9 +301,9 @@ function renderPopular() {
     popularContainer.innerHTML = '';
 
     popularList.forEach((art, idx) => {
-        const item = document.createElement('div');
+        const item = document.createElement('a');
         item.className = 'popular-item';
-        item.onclick = () => window.location.href = art.url;
+        item.href = art.url;
 
         item.innerHTML = `
             <span class="popular-number">0${idx + 1}</span>
